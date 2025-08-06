@@ -1,0 +1,46 @@
+name: floward_task
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  font_awesome_flutter: ^10.9.0
+  # State Management
+  flutter_bloc: ^9.1.1
+  # Responsive
+  flutter_screenutil: ^5.9.3
+  # HTTP Client
+  dio: ^5.8.0+1
+  # Animation
+  animate_do: ^4.2.0
+  # Functional Programming
+  dartz: ^0.10.1
+
+dev_dependencies:
+  flutter_launcher_icons: "^0.13.1"
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/logo.jpg"
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  # Code Generator
+  flutter_gen: ^5.11.0
+  build_runner: ^2.6.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
